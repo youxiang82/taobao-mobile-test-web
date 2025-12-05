@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "复古运动休闲鞋",
+    "price": "480",
+    "img": "https://placehold.co/300x300/eee/555?text=Shoes",
+    "sales": "1000+人付款"
+  },
+  {
+    "id": 2,
+    "title": "羊羔毛外套女冬",
+    "price": "469",
+    "img": "https://placehold.co/300x300/ddd/555?text=Coat",
+    "sales": "500+人付款"
+  },
+  {
+    "id": 3,
+    "title": "原创设计帆布包",
+    "price": "59",
+    "img": "https://placehold.co/300x300/ccc/555?text=Bag",
+    "sales": "2000+人付款"
+  },
+  {
+    "id": 4,
+    "title": "保暖护耳毛线帽",
+    "price": "29.9",
+    "img": "https://placehold.co/300x300/bbb/555?text=Hat",
+    "sales": "800+人付款"
+  }
+]

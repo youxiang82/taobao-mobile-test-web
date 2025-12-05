@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>首页 - yxh527</title>
+  <!-- 引用外部样式表 -->
+  <link rel="stylesheet" href="css/yxh527_style.css">
+</head>
+
+<body id="page-home">
+  <div class="yxh527-container">
+    <!-- 头部：状态栏、Tab、搜索框 -->
+    <div class="yxh527-home-header">
+      <div class="yxh527-status-bar"><span>19:36</span><span>5G</span></div>
+      <div class="yxh527-tabs yxh527-no-scroll">
+        <div class="yxh527-tab">关注</div>
+        <div class="yxh527-tab active">推荐</div>
+        <div class="yxh527-tab">订阅</div>
+        <div class="yxh527-tab">数码</div>
+      </div>
+      <div class="yxh527-search-area">
+        <!-- 点击跳转搜索页 -->
+        <a href="search.html" class="yxh527-search-box">
+          <span style="color:#ff5000;font-weight:bold;margin-right:5px;font-size:16px;">📷</span>
+          当前只支持默认搜索
+          <div class="yxh527-search-btn">搜索</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 金刚区导航 -->
+    <div class="yxh527-nav-grid">
+      <div class="yxh527-nav-item">
+        <div class="yxh527-nav-icon"><img src="https://placehold.co/100x100/ff5000/fff?text=U" alt="icon"></div>省钱卡
+      </div>
+      <div class="yxh527-nav-item">
+        <div class="yxh527-nav-icon"><img src="https://placehold.co/100x100/ff9000/fff?text=R" alt="icon"></div>红包签到
+      </div>
+      <div class="yxh527-nav-item">
+        <div class="yxh527-nav-icon"><img src="https://placehold.co/100x100/a020f0/fff?text=F" alt="icon"></div>试用领取
+      </div>
+      <div class="yxh527-nav-item">
+        <div class="yxh527-nav-icon"><img src="https://placehold.co/100x100/00b578/fff?text=W" alt="icon"></div>淘工厂
+      </div>
+      <div class="yxh527-nav-item">
+        <div class="yxh527-nav-icon"><img src="https://placehold.co/100x100/ffc300/fff?text=C" alt="icon"></div>菜鸟驿站
+      </div>
+    </div>
+
+    <!-- 特色活动卡片 -->
+    <div class="yxh527-featured-row">
+      <div class="yxh527-feat-card">
+        <div class="yxh527-feat-title" style="color:#ff0036">淘宝直播 <span
+            style="font-size:10px;color:#999;margin-left:4px;font-weight:normal">播不停</span></div>
+        <div class="yxh527-feat-img"><img src="https://placehold.co/150x150/ff4e00/fff?text=LIVE">
+          <div class="yxh527-feat-tag">直播价</div>
+        </div>
+        <div class="yxh527-feat-price">¥439</div>
+      </div>
+      <div class="yxh527-feat-card">
+        <div class="yxh527-feat-title" style="color:#a020f0">百亿补贴 <span
+            style="font-size:10px;color:#999;margin-left:4px;font-weight:normal">领国补</span></div>
+        <div class="yxh527-feat-img"><img src="https://placehold.co/150x150/a020f0/fff?text=SUB">
+          <div class="yxh527-feat-tag">补贴价</div>
+        </div>
+        <div class="yxh527-feat-price">¥119.9</div>
+      </div>
+      <div class="yxh527-feat-card">
+        <div class="yxh527-feat-title" style="color:#00b578">淘宝秒杀 <span
+            style="font-size:10px;color:#999;margin-left:4px;font-weight:normal">限时抢</span></div>
+        <div class="yxh527-feat-img"><img src="https://placehold.co/150x150/00b578/fff?text=FLASH">
+          <div class="yxh527-feat-tag">秒杀价</div>
+        </div>
+        <div class="yxh527-feat-price">¥11.8</div>
+      </div>
+    </div>
+
+    <!-- 商品列表容器 (由JS填充) -->
+    <div id="yxh527-home-list"></div>
+
+    <!-- 底部导航 (5个图标) -->
+    <div id="yxh527-footer">
+      <div class="yxh527-foot-item active">
+        <div class="yxh527-foot-icon">🏠</div>首页
+      </div>
+      <a href="#" class="yxh527-foot-item">
+        <div class="yxh527-foot-icon yxh527-icon-video"></div>视频
+      </a>
+      <a href="message.html" class="yxh527-foot-item">
+        <div class="yxh527-foot-icon">💬</div>消息
+      </a>
+      <a href="cart.html" class="yxh527-foot-item">
+        <div class="yxh527-foot-icon">🛒</div>购物车
+      </a>
+      <a href="me.html" class="yxh527-foot-item">
+        <div class="yxh527-foot-icon">👤</div>我的
+      </a>
+    </div>
+  </div>
+  <!-- 引用JS文件 -->
+  <script src="js/yxh527_script.js"></script>
+</body>
+
+</html>
